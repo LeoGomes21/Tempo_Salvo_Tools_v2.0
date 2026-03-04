@@ -1,0 +1,539 @@
+# This file contains metadata for your plugin.
+
+# This file should be included when you package your plugin.# Mandatory items:
+
+[general]
+name=Tempo Salvo Tools
+qgisMinimumVersion=3.44
+supportsQt6=True
+description=Plugin para gerenciamento e análise de camadas vetoriais, raster e malhas no QGIS. Com o Tempo Salvo Tools, você automatiza tarefas comuns e avançadas com um conjunto abrangente de módulos organizados por tipo de camada (linhas, pontos, polígonos, raster e malhas). O plugin permite criar, personalizar, converter e exportar camadas para diversos formatos, como DXF, KML, KMZ, DAE, STL, OBJ, além de XLSX. Inclui ferramentas para geração de curvas de nível 3D, perfis altimétricos, platôs sobre MDT, cálculo de volumes entre superfícies, gráficos de estruturas solares, rasterização de malhas e operações topológicas. Suporte total a projeções UTM/Geográficas com troca dinâmica de CRS, além de integração com Qgis2threejs para visualização 3D. Ideal para profissionais de geoprocessamento, engenharia, topografia e SIG que buscam precisão, eficiência e uma interface intuitiva.
+	🌐
+	Plugin for managing and analyzing vector, raster, and mesh layers in QGIS. With Tempo Salvo Tools, you can automate both common and advanced tasks using a comprehensive set of modules organized by layer type (lines, points, polygons, rasters, and meshes). The plugin allows you to create, customize, convert, and export layers to various formats such as DXF, KML, KMZ, DAE, STL, OBJ, as well as XLSX. It includes tools for generating 3D contour lines, elevation profiles, platforms over DEMs, volume calculations between surfaces, solar structure charts, mesh rasterization, and topological operations. Full support for UTM/Geographic projections with dynamic CRS switching, along with integration with Qgis2threejs for custom 3D visualization. Perfect for professionals in GIS, engineering, surveying, and geoprocessing who seek precision, efficiency, and an intuitive interface.
+version=2.0
+author=Leonardo Gomes
+email=leogomes21@gmail.com
+
+about= 	(/◕ヮ◕)/   ♫♫♪ ❤️ QGis ♪♫♫    (＾ｕ＾) 
+	
+	📎 Use a versão do QGis 3.36 ou superior 📎
+	🛠 Veja a baixo a lista de funcionalidades do Plugin🛠
+
+    🧰 Gerenciar Camadas: Linhas
+	📑 Controle da Lista de Camadas
+	🪄 Adicione camadas em um clique
+	📏 Camada de linhas com valores métricos automatizados
+	💾 Salve em múltiplos formatos em um clique
+	🖌 Personalização de rotulagem Simples e HTML
+	⏫ Exporte a camada de linhas personalizadas para DXF
+	⏫ Exporte a camada de linhas personalizadas para KML
+	⏫ Adicione camada kml/dxf editáveis e textos de dxf
+	🧬 Clone as camadas de linhas
+	🔁 Troque projeção da camada de linha rapidamente
+	🖌 Modifique a cor da linha rapidamente
+	🔄 Altere a espessura da linha rapidamente
+	🔌 Delete camadas com escolha opções de salvamento
+	
+	🧰 Gerenciar Camadas: Polígonos
+	📑 Controle da Lista de Camadas
+	🪄 Adicione camadas de Polígonos em um clique
+	📏 Camada de polígonos com valores métricos automatizados
+	💾 Salve em múltiplos formatos em um clique
+	🖌 Personalização de rotulagem Simples e HTML
+	⏫ Exporte a camada de polígonos personalizadas para DXF
+	⏫ Exporte a camada de polígonos personalizadas para KML
+	⏫ Adicione camada kml/dxf editáveis e textos de dxf
+	🧬 Clone as camadas de Polígonos
+	🔁 Troque projeção da camada polígonos rapidamente
+	🖌 Modifique as cores do polígonos rapidamente
+	🔄 Altere a espessura da camada de polígonos rapidamente
+	🔌 Delete camadas com escolha opções de salvamento
+	
+	🧰 Gerenciar Camadas: Pontos
+	📑 Controle da Lista de Camadas
+	🪄 Adicione camadas de Pontos em um clique
+	📏 Camada de pontos com valores métricos automatizados
+	💾 Salve em múltiplos formatos em um clique
+	🖌 Personalização de rotulagem Simples e HTML
+	⏫ Exporte a camada de pontos personalizadas para DXF
+	⏫ Exporte a camada de pontos personalizadas para KML
+	⏫ Adicione camada kml/dxf editáveis e textos de dxf
+	🧬 Clone as camadas de pontos
+	🔁 Troque projeção da camada pontos rapidamente
+	🖌 Modifique as cores do pontos rapidamente
+	🔄 Altere o tamanho do pontos rapidamente
+	🔌 Delete camadas com escolha opções de salvamento
+	
+	🧰 Gerenciar Camadas: Rasters
+	📑 Controle da Lista de Camadas
+	⏫ Exporte a camada Rasters personalizadas para DXF
+	⏫ Exporte a camada Rasters personalizadas para KML
+	✅ Acesso rápido ao Plugin Qgis2threejs
+	🧬 Clone as camadas de linhas
+	💾 Salve a camada Raster rapidamente
+	⏫ Adicione camadas Raster e imagens
+	
+	🧰 Gerenciar Camadas: Malhas
+	📑 Controle da Lista de Camadas
+	⏫ Exporte a camada de Malhas 3D para DXF
+	⏫ Exporte a camada de Malhas 3D para DAE
+	⏫ Exporte a camada de Malhas 3D para STL
+	⏫ Exporte a camada de Malhas 3D para OBJ
+	⏫ Exporte a camada de Malhas personalizadas para KML
+	🧊 Visualize a camada de Malha em 3D personalizada
+	💾 Salve a camada de Malha rapidamente
+	⏫ Adicione camadas Raster
+	⏳ Mais funções serão adicionadas 
+	
+	📌 Módulo do Plugin: Gerar curvas de Níveis 3D
+	〰️ Crie Curvas de Níveis em 1 clique, com diversas personalizações
+	⏫ Exporte para DXF
+	
+	📌 Módulo do Plugin: Gerar Setas Sobre o MDT
+	➜ Crie Linhas personalizadas em forma de setas sobre o MDT com inclinação
+	⏫ Exporte para DXF
+	
+	📌 Módulo do Plugin: Extrair Cotas de Raster
+	📑 Extraia Camada simples de pontos cotados do MDT
+	📑 Extraia Camada simples de polígonos cotados do MDT
+	📑 Extraia Camada de polígonos estilizadas de acordo com as cores do Raster
+	📑 Extraia Camada de polígonos atribuído cores de acordo com o valor do Raster
+	
+	📌 Módulo do Plugin: Gerar Grade UTM/GEO
+	🌐 Crie grades de molduras UTM com equidistâncias métricas variáveis
+	🌐 Crie grades de molduras adaptáveis a geometria
+	🌐 Crie grades de molduras Geográfica com equidistâncias angulares variáveis
+	🌐 Altere a Projeção de Geográfica para UTM e vice-versa rapidamete
+	⏫ Exporte para DXF
+	
+	📌 Módulo do Plugin: Exportar Fotos para KMZ
+	📂 Selecione uma pasta com as imagens com georreferencia
+	🌍 Crie Camada KMZ de fotos com geolocalização
+	🖊 Configure a posição do ScreenOverlay
+	📍 Selecione o ícone de Cada foto
+	
+	📌 Módulo do Plugin: Exporta Imagens para KMZ  
+	📂 Carregamento de imagens de uma pasta e miniaturas em tableView  
+	🖼️ Exibição de miniaturas e seleção de ícones personalizados 
+	🗂️ Sincronização dinâmica de camadas QGIS e campos para georreferenciamento das imagens  
+	🔄 Atualização responsiva de seleção 
+	📑 Geração de KML estilizado com balões HTML contendo atributos, tabela
+	🖊 Configure a posição do ScreenOverlay
+	📍 Selecione o ícone de Cada foto
+	
+	📌 Módulo do Plugin: Adicionar Camada de Pontos XLX
+	📂 Detecção automática de planilhas abertas (Excel / Calc)  
+	📊 Visualização imediata da primeira aba da planilha no tableView  
+	📐 Seleção dinâmica de colunas X, Y e Z 
+	⚠️ Validação de células vazias e coerência com o CRS (Geográfico / UTM)  
+	🌍 Seleção e exibição de SRC via diálogo padrão do QGIS  
+	📍 Criação de camada de pontos 2D / 3D com nome igual ao arquivo da planilha  
+	🔒 Bloqueio de edição em colunas numéricas no tableView  
+	🔄 Interface responsiva: atualização periódica, redimensionamento automático de linhas e colunas  
+	
+	📌 Módulo do Plugin: Converter Linhas para Polígonos
+	🔄 Converte uma camada de linhas para polígonos com diversos processos unificados
+	
+	📌 Módulo do Plugin: Converter Polígonos para Linhas
+	🔄 Converte uma camada de polígonos para linhas com diversos processos unificados
+	
+	📌 Módulo do Plugin: Operações sobre Linhas
+	📝 Crie ponto sobre a linha com opções de vértices
+	📝 Crie linha segmentadas por comprimento ou por partes
+	📝 Crie polígonos ao logo da linha, quadrado, círculos ou hexágonos
+	
+	📌 Módulo do Plugin: Linhas Dentro de Polígonos
+	📝 Crie linhas dentro de polígonos com direções diversas
+	
+	📌 Módulo Plugin: Gerar Matrizes Vetoriais
+	📝 Crie Matrizes retangulares de Polígonos
+	📐 Defina número de linha, colunas e rotação
+	📝 Crie Matrizes Polares de Polígonos
+	📐 Defina raio, rotação anéis, faixa angular e posição
+	📝 Crie Matrizes Setoriais de Polígonos a partir de pontos
+	📐 Defina raio, rotação anéis, Circular ou geométrico
+	📝 Crie Matrizes Espirais de Polígonos
+	📐 Defina crescimento radial, repetições e crescimento angular
+	🧊 Edite tudo em tempo real
+	⏳ Configuração de Linha, será adicionada (talvez)
+	
+	📌 Módulo Plugin: Geoprocessamento de Polígonos
+	📝 Crie Camada de polígonos de Inserseção, Diferença e União
+	🧊 Edite Inserseção e Diferença em tempo real, adicione ou arraste as feições
+	🔄 Atualização automática da área e do Perímetro
+	⏳ Mais ações serão adicionadas futuramente
+	
+	📌 Módulo Plugin: Dimensionamento de Vetores
+	📝 Crie Camada de dimensionamento linear, livre e conectada 
+	📝 Crie Camada de dimensionamento angular conectada
+	🔄 Atualização automática do dimensionamento sobre a feição polígono
+	🧊 Altere em tempo real: Tamanho do texto, da seta, recuo e cores
+	⏫ Exporte para DXF as camadas de dimensionamento personalizadas
+	🔌 Delete Rapidamente as camadas de dimensionamento
+	
+	📌 Módulo Plugin: Gerar Notas Mecânicas
+	📝 Crie Notas conectadas a camadas de pontos (escolha o campo do rótulo).
+	📝 Crie Nota livre: digite o texto e clique no mapa.
+	📐 Altere Indicadores Seta / Circular / Quadrado com tamanho em mm.
+	📐 Tenha Controle da linha inclinada e cauda (mm) + orientação NE/NW/SE/SW.
+	📐 Altere Cores independentes (linha/indicador e texto) e tamanho de texto em mm.
+	⏫ Exporte DXF linhas com comprimento real e MTEXT.
+	🔄 Atualize tudo em tempo real.
+	🔌 Delete Rapidamente as camadas de Notas
+	
+	📌 Módulo do Plugin: Criação de Malhas
+	📝 Crie Malhas em 1 clique
+	
+	📌 Módulo do Plugin: Rasterização de Malhas
+	📝 Crie Camada raster em 1 clique 
+	
+	📌 Módulo do Plugin: Converte para Malhas
+	🔃 Converta Malha DXF 3D FACE para 2DM
+	🔃 Converta Malha STL para 2DM
+	🔃 Converta Mahha DAE para 2DM
+	🔃 Converta Malha OBJ para 2DM
+	
+	📌 Módulo do Plugin: Gerar Platô sobre MDT
+	📝 Crie um platô sobre o MDT a partir de um polígonos
+	📝 Crie estaqueamentos
+	📝 Obtenha Talude, crie camada de coordenadas juntas
+	📈 Vizualize o gráfico do estaqueamento
+	
+	📌 Módulo do Plugin: Calcular Volumes entre MDT's
+	📝 Crie Camada do MDT Corte/Aterro
+	📝 Exporte para Excel
+	
+	📌 Módulo do Plugin: Gráfico de Perfis de MDT's
+	📉 Visualise gráfico de altimetria a partir de linha temporária ou fixa
+	🪬 Exiba o valor da altimetria no Mapa
+	🎢 Vizualize o gráfico de inclinação com espaçamento variável
+	🪬 Exiba o valor da inclinação no mapa
+	⏫ Exporte para .png, .jpg, .pdf, .tiff, .sgv e .dxf
+	📝 Crie camada de pontos
+	🪬 Opções de gráfico preto ou branco
+	
+	📌 Módulo do Plugin: Gráfico com Talude 2D
+	📝 Crie estaqueamento a partir de pontos ou linhas
+	🔧 Configure cortes e aterro dinamicamente 
+	🎢 Vizualize o gráfico com talude
+	⏫ Exporte o gráfico para DXF
+	
+	📌 Módulo do Plugin: Gráficos de Estruturas Solar
+	📐 Calcule inclinação, comprimento da estaca, e outras
+	🎢 Vizualize o gráfico da estrutura e controle as alturas das estacas
+	⏫ Exporte camada de alturas das estacas  para DXF
+	⏫ Exporte todos os Gráficos matplotlib em PDF
+	💾 Salve as camadas tratadas em Geopackage
+	
+	📌 Módulo do Plugin: Cálculos de Redes de Drenagem (Tempo Salvo Tools)
+	✅ Gere rede de drenagem, canais e bacias/sub-bacias em poucos cliques
+	🔧 Motores integrados: SAGA, TauDEM e WhiteboxTools (seleção por rádio)
+	🗺️ Selecione o MDT/DEM com preview e informações (SRC, resolução, extensão)
+	⚙️ Ajuste parâmetros essenciais (threshold, minslope, modo basins/subbasins)
+	🚀 Processamento em Task (não trava o QGIS) + workspace/DEM seguro para evitar erros
+	🌊 Poças e Inundações
+	📐 Cálculo de poças/depressões e manchas de inundação
+	🕒 Simulação de inundação em tempo real com controles dedicados
+	🎨 Resultados com simbologia automática (ex.: por ORDER/hierarquia)
+	🛠️ Criação e gestão de canais
+	📝 Crie camadas de linhas com MapTool (desenho em tempo real no mapa)
+	📋 Gerencie camadas e feições por tabelas (seleção, edição e exclusão controlada)
+	🧩 Crie/valide campos e parâmetros de canal: triangular, retangular, trapezoidal e circular
+	📦 Organização automática no Layers: grupos SAGA/TauDEM/Whitebox e CANAIS
+	📈 Gráficos e análise
+	🎢 Visualize gráfico do canal x terreno (perfil) no painel
+	♻️ Gráfico atualiza automaticamente conforme seleção/edição do canal
+	💾 Exportação e entregáveis
+	🧳 Salve camadas em GeoPackage (organizado e pronto para entregar)
+	⏫ Exporte gráfico/perfil para DXF
+	⏫ Exporte canais 2D e 3D (linha personalizada) para uso em CAD/modelagem
+	
+	🛠 Verifique se sua máquina possui todos os Módulos Python necessários instalados
+	
+	⚙️ pip install xlsxwriter
+	⚙️ pip install pyqtgraph
+	⚙️ pip install simplekml
+	⚙️ pip install PyOpenGL
+	⚙️ pip install requests
+	⚙️ pip install openpyxl
+	⚙️ pip install Pillow
+	⚙️ pip install ezdxf
+	⚙️ pip install numpy
+	⚙️ pip install lxml
+
+tracker=https://github.com/LeoGomes21/Tempo_Salvo_Tools_v2.0/issues
+repository=https://github.com/LeoGomes21/Tempo_Salvo_Tools_v2.0
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=kmz, kml, dxf, dae, stl, obj, raster, export, mash, 3D, graphic, matrix
+
+homepage=https://www.youtube.com/watch?v=FmtvaKPe7ow&t=1s
+category=Plugins
+icon=icon.png
+# experimental flag
+experimental=False
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.44, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+Category of the plugin: Raster, Vector, Database or Web
+# category=
+
+# If the plugin can run on QGIS Server.
+server=False
+
+# Changelog
+changelog=2.0
+	⏫ Adicionado Suporte ao Qt6
+	⏫ Adicionado Opção de drag&drop de camadas editáveis dxf/kml/kmz e outros em Gereciar Camadas Polígonos/Pontos
+	🔃 Ajustes e otimizações em adicionar camadas editáveis kml/kmz em Gereciar Camadas Polígonos
+
+	* 1.9.25
+	⏫ Adicionado Opção de drag&drop de camadas editáveis dxf/kml/kmz e outros em Gereciar Camadas Linhas
+	🔃 Ajustes e otimizações em adicionar camadas editáveis kml/kmz em Gereciar Camadas Linhas
+
+	* 1.9.24
+	🔃 Ajustes e melhorias de comportamento de sinais de conexão em Grade UTM/GEO
+	⚠️ Correção de atribuição de coordenadas SIRGAS2000 para o Norte em Grade UTM/GEO
+	🔃 Ajustes e otimizações em Exportar Fotos para KMZ
+	🔃 Ajustes e otimizações em Exportar Imagens para KMZ
+	🔃 Ajustes e otimizações em Gerar Notas Mecânicas
+
+	* 1.9.23
+	⚠️ Correção de comportamento de sinais de conexão em Geoprocessamento de Polígonos
+	🔃 Ajuste e melhoria no processo de Interseção em Geoprocessamento de Polígonos
+	🔃 Ajuste no comportamento dos botões em Gerar Gráficos com Talude 2D
+	⚠️ Correção de comportamento de sinais de conexão em Gerar Gráficos com Talude 2D
+	⚠️ Correção de comportamento de sinais de conexão em Criar Platôs sobre o MDT
+	⚠️ Correção de comportamento de sinais de conexão em Gerar Gráficos de Estruturas
+	🔃 Ajustes e melhorias em Adicionar Camada de Pontos XLS
+	⚠️ Remoção da lógica do ODS por incompatibilidade em Adicionar Camada de Pontos SLX
+	📌 Em Gerenciar Camadas Linhas
+	🔃 - Ajustes na lógica de aproximar a feição
+	🔃 - Ajustes na lógica de sinais 
+	🔃 - Ajustes na lógica de etiquetas
+	🔃 - Ajustes e melhorias na criação e no salvamento de SHP
+	📌 Em Gerenciar Camadas Polígonos
+	🔃 - Ajustes na lógica de aproximar a feição
+	🔃 - Ajustes na lógica de sinais
+	🔃 - Ajustes e melhorias na criação e no salvamento de SHP
+	📌 Em Gerenciar Camadas Pontos
+	🔃 - Ajustes na lógica de aproximar a feição
+	⚠️ - Correção de erro fatal ocasional ao abrir o diálogo de exportar kml
+	⚠️ - Correção ao exportar kml com imagens no balão da feição da tabela
+	🔃 - Ajustes e melhorias na criação e no salvamento de SHP
+	📌 Em Gerenciar Camadas Rasters
+	⏫ - Adicionado a lógica do botão Salvar Múltiplos
+	🔃 - Ajustes na lógica de reprojetar
+
+	* 1.9.22
+	⏫ Adicionado Diversa configurações e ações em Gerar Redes de Drenagem
+	⚠️ Correção de duplicação ao Exportar kml de Linhas em Gerenciar Camadas Linhas
+	🔃 Ajustes e melhorias ao exportar o gráfico dxf em Gerar Perfis
+	🔃 Ajustes e melhorias ao exportar o gráfico dxf em Gerar Gráficos Com Taludes 2D
+	⏫ Adicionado a opção de explodir linhas em Operações sobre Linhas
+	🔃 Ajuste na lógica de segmentação de linhas em Operações sobre Linhas
+	⚠️ Correção de conflitos de informações entre versões do Plugin
+
+	* 1.9.21
+	⚠️ Correção de sincronização da visibilidade de camadas dentro de Grupos
+	⏫ Adicionado Cálculos de Redes de Drenagem
+
+	* 1.8.20
+	⚠️ Correção de conflitos com Camadas Rasters de diferentes projeções em Gerar Gráficos de Perfis
+	🔃 Ajustes e otimizações nos processos de geração dos gráficos em Gerar Gráficos de Perfis
+	🔃 Ajustes e otimizações ao exportar para DXF em Gerar Gráficos de Perfis
+	⚠️ Correção ao Gerar Curvas de Níveis em Camadas Rasters em Coordenadas Geográficas
+	🔃 Ajustes para converter em UTM ao exportar Curvas de Níveis para DXF Camadas que estiverem em Coordenadas Geográficas
+	⏫ Adicionado as configurações em tempo real em Gerar Curvas de Níveis
+	⏫ Adicionado zoom a camada de Selecionada na lista de Calculadas em Gerar Gráficos de Estruturas Solar
+
+	* 1.8.19
+	Em: Gerar Gráficos de Estruturas Solar
+	⚠️ Correção de Sincronização de seleção das feições
+	⏫ Adicionado botão de Salvar gráficos em blocos no PDF
+	⏫ Adicionado botão de salvar as camadas calculadas em Geopackage
+	⏫ Adicionado botão de abrir a camada salva de Geopackage
+	⏫ Adicionado botão de adição logo no gráfico matplotlib
+	🔃 Ajuste de melhorias e otimizações no código
+
+	* 1.8.18
+	⚠️ Correção para a Versão do Qgis 3.42.0 em Gerar Notas Mecânicas
+	⏫ Adicionado a opção de exportar a camada PointZ para DXF em Gerenciar Camadas Pontos
+	🔃 Ajustes ao Reprojetar Camada de Pontos/Polígonos, inclui agora a cópia do Estilo
+	⏫ Adicionado abrir Excel no menu do contexto do treeView em Gerenciar camadas: Pontos
+
+	* 1.8.17
+	⏫ Adição do Módulo: Gerar Notas Mecânicas
+	🔃 Ajuste no desbloqueio do botão de executar Matriz Setorial
+
+	* 1.7.17
+	🔃 Alteração de visualização do gráfico 3D de malhas para Phong + rim/silhouette
+	⏫ Adicionado escala de cores em gráfico 3D de Malhas
+	⏫ Adicionado melhorias de rotação e arrasto em gráfico 3D de Malhas
+	⏫ Adicionado botão de aproximar a malha em gráfico 3D de Malhas
+
+	* 1.7.16
+	⚠️ Correção de duplicidade no dimensionamento ao adicionar uma nova feição em Dimensionamento de Vetores
+	🔃 Ajustes ao criar o dimensionamento angular em coordenadas geográficas em Dimensionamento de Vetores
+
+	* 1.7.15
+	⚠️ Correção de sincronização de seleção em camadas dentro de grupos em Gerenciar Camadas
+	⚠️ Correção de conflitos de ação em Operações com Linhas
+	⏫ Adicionado opção de exportar pontos de Corte/Aterro em Gerar Gráficos com Talude
+	🔃 Ajustes de sincronização de seleção em Gerar Gráficos com Talude
+	🔃 Ajuste na posição em que o gráfico é exportado para dxf em Gerar Gráficos com Talude
+	🔃 Ajustes de simbologia em Gerar Gráficos com Talude
+	⚠️ Correção ao adicionar camada dxf de pontos em Gerenciar Camada Pontos
+	⚠️ Correção ao exportar camada para kml e xlsx em Gerenciar Camada Pontos
+	⚠️ Correção ao exportar camada para xlsx em Gerenciar Camada polígonos/Linhas
+	🔃 Ajustes nos métodos de salvamento múltiplos em Gerenciar Camada Pontos/Polígonos/Linhas
+	🔃 Ajustes no método de exportação de pontos para dxf em Gerenciar Camada Pontos
+	🔃 Ajustes nos controle de cores e tamanho de feições em Gerenciar Camada Pontos
+	🔃 Ajustes em configurações de Etiquetas em Gerenciar Camada
+	🔃 Ajustes de sincronização de marcação de camadas em grupos com o treeView
+	⚠️ Correção nas mensagens de exportação dos formatos de Malha para KML, DXF, DAE, STL e OBJ
+	⏫ Adicionado a Inclinação como variável em Gerar Platô sobre o MDT
+	⏫ Adicionado checkbox opcional de gerar a malha de imediato em Gerar Platô sobre o MDT
+	🔃 Ajustes na rotulagem e em estilos em Gerar Platô sobre o MDT
+	⏫ Adição do Módulo: Dimensionamento de Vetores 
+
+	* 1.6.14
+	⏫ Adicionado controle de amostras ao gerar gráfico de perfis
+	⚠️ Correção ao reprojetar camadas de Malhas
+	🔃 Otimização de exportação de malhas em KML, DAE, STL, DXF, OBJ
+	🔃 Ajuste na sincronização de seleção em Gerenciar Camadas: Raster/Malha
+	⏫ Adicionado botão de Adicionar Camadas em Gerenciar Camadas: Raster/Malha
+
+	* 1.6.13
+	⚠️ Correção do erro ao fechar a barra de progresso no Gerar Gráfico de Taludes
+	🔃 Ajustes de sincronização dos botões em Gerar Gráfico de Taludes
+	⚠️ Correção de erro ao executar camada de Multipolígonos em Gerar Platô
+	⚠️ Correção de erro de divisão por zero com distâncias muito pequenas em Gerar Platô
+	🔃 Ajuste de otimização de código em Gerar Platô e em Gerar Gráfico de Taludes
+	🔃 Ajuste no comportamento ao gerar novas camadas em Gerar Matrizes de Vetores
+	⏫ Adição do Módulo: Geoprocessamento de Polígonos de Interseção, Diferença e União
+	
+	* 1.5.12
+	⏫ Adicionado Matrizes Espirais, em Gerar Matrizes Vetoriais
+	🔃 Ajuste ao Adicionar Camada dxf para incluir o LineStringZ e adicionando Z à Tabela
+	🔃 Ajustes na execução em adicionar as camada em Linhas Dentro de Polígonos
+
+	* 1.5.11
+	⏫ Adicionado Matriz Setorial em Gerar Matrizes Vetoriais
+	🔃 Ajuste para detecção automática de edição da feição em Matrizes Retangulares e Polares
+	⚠️ Correção residual do código na Exportação DXF em camadas de Linhas
+
+	* 1.5.10
+	⏫ Adicionado botão de resetar em Gerar Matrizes Vetoriais
+	🔃 Ajuste na lógica de gerar Matriz por Quadrante
+	🔃 Ajuste no comportamento na troca de camadas
+	🔃 Ajuste no comportamento da seleção de feições
+
+	* 1.5.9
+	⚠️ Correção para evitar exclusão automática da camada de matriz ao fechar o diálogo
+
+	* 1.5.8
+	⚠️ Correção ao adicionar textos de DXF por Pontos
+	⚠️ Correção no contexto do Menu em Gerenciar Camadas: Malha
+	⚠️ Correção na importação de camada de Polígonos KML/KMZ
+	⚠️ Correção de sincronização ao renomear em Gerenciar Camada: Linha
+	⏫ Adicionado Módulo Plugin: Gerar Matrizes Vetoriais
+
+	* 1.4.7
+	🔃 Ajustes na configuração de Menu em Gerenciar Camadas Polígonos
+	⏫ Adicionado a opção de controle de transparência para Polígonos
+	🔃 Ajustes de atualização de simbologia em polígono em tempo real
+	⚠️ Correção na interface do Linhas Dentro de Polígonos
+	🔃 Ajuste na visualização do Linhas Dentro de Polígonos
+	⏫ Adicionado atualização em tempo real do Linhas Dentro de Polígonos
+	🔃 Ajustes no diálogo de exportar linhas dxf em Gerenciar Camadas
+	🔃 Ajustes no diálogo de exportar linhas kml em Gerenciar Camadas
+	⚠️ Correção da barra de progresso em Gerar Curvas de Níveis 3D
+	⚠️ Correção do erro ao adicionar camada dxf de polígonos
+	⏫ Adicionado barra de progresso ao adicionar camadas de linhas kml/kmz/dxf
+	⏫ Adicionado barra de progresso ao adicionar camadas de polígonos kml/kmz/dxf
+	⏫ Adicionado barra de progresso ao adicionar camadas de pontos kml/kmz/dxf
+
+	* 1.4.6
+	🔃 Ajustes na interface de Gerar Gráfico com Taludes 2D
+	⚠️ Correção na geometria de linhas fechadas Taludes 2D
+	🔃 Ajustes de comportamento dos botões radio e tableWidgetLista
+	⚠️ Correção de redundância do código em Gerar Perfil Topográfico
+	⏫ Adicionado botão Reprojetar em Gerenciar Camadas: Raster
+	⏫ Adicionado botão Clonar em Gerenciar Camadas: Raster
+	⚠️ Correção do botão visualizar em Gerenciar Camadas: Raster
+	🔃 Ajuste no comportamento de Sincronização em Gerenciar Camadas: Raster/Malha
+	⏫ Adicionado botão Clonar em Gerenciar Camadas: Polígonos
+	⏫ Adicionado botão Clonar em Gerenciar Camadas: Pontos
+	⏫ Adicionado botão Clonar em Gerenciar Camadas: Malha
+	⚠️ Correção ao Salvar XLSX em Gerenciar Camadas: Polígonos
+	⚠️ Correção do botão Visualizar em Gerenciar Camadas: Polígonos
+	⏫ Adicionado botão de Adicionar Camadas em Gerenciar Camadas: Polígonos
+	⏫ Adicionado botão de Adicionar Camadas em Gerenciar Camadas: Pontos	
+
+	* 1.3.5
+	🔃 Ajustes no diálogo de Cálculo de Volumes
+	🔃 Ajustes no comportamento da interface do Cálculo de Volumes
+	⚠️ Correção da Interface do Gerar Platô sobre o MDT
+	🔃 Ajuste na lógica de Salvar Raster
+	🔃 Otimização dos processos de Extrair cotas de Raster
+	🔃 Ajuste na interface de Extrair cotas de Raster
+	🔃 Ajustes em gerar grade GEO inserido percentual de preenchimento
+	🔃 Ajustes de rotulagem na geração das linhas de SRC
+	⏫ Adicionado Botão de Grade GEO Ajustado
+	⏫ Adicionado botões de troca rápida entre UTM e Geográfica
+
+	* 1.2.4
+	🔃 Ajuste na geração de Taludes
+	🔃 Ajuste nas linhas representativas do Talude
+	🔃 Ajustes na interface do diálogo do gerar Platô
+	🔃 Ajuste no comportamento de sincronização (Polígonos e Pontos)
+	⏫ Adicionado configuração de etiquetas (Pontos e Polígonos)
+	⏫ Adicionado restrições a todos os botões do Gerenciar Camadas
+	⏫ Adicionado toolTip do treeView do Gerenciar Camadas (Raster/Malha)
+	⏫ Adicionado as funcionalidades de todos os botões de controle de visualização 
+	⏫ Adicionado as funcionalidades de todos os botões de controle de Renomear
+	⏫ Adicionado as funcionalidades de todos os botões de controle de Deletar
+	⏫ Adicionado a funcionalidade do botão Salvar Múltiplos (Polígonos/Pontos)
+	⏫ Adicionado as funcionalidades de todos os botões de controle Salvar
+	⏫ Adicionado a funcionalidade do botão Salvar todos
+	⏫ Adicionado a funcionalidade do botão Tabela (Polígonos/Pontos)
+	🔃 Ajuste na lógica de salvar .shp (Linhas)
+	🔃 Ajuste na interface do Gerenciar Camadas
+	🔃 Ajustes da interface do Gerenciar Camadas
+
+	* 1.1.3
+	⏫ Adicionado Melhorias ao Adicionar dxf (Linhas)
+	⏫ Adicionado Melhorias ao Adicionar kml/kmz (Linhas)
+	⚠️ Correção de importação dxf
+	⚠️ Correção de controle de espessura (Linha)
+	⚠️ Correção da visibilidade de grupos
+	🔃 Ajuste na lógica de geração de perfil topográfico
+	⏫ Adicionada automatização da ID ao adicionar uma nova feição
+
+	* 1.1.2
+	⏫ Adição do Módulo: Exportar Imagens para KMZ
+	⏫ Adição do Módulo: Adicionar Camadas Excel/Calc
+	🔃 Ajuste na função de Etiquetas Simples (Linha)
+	🔃 Ajuste na função de Adicionar Camada DXF
+	🔃 Ajustes no nome gerado pela criação e rasterização de Malhas
+	⚠️ Correção na escolha de salvamento ao criar a malha
+	🔃 Ajuste do comportamento de sincronização no Gerenciar Camadas
+	🔃 Ajuste na lógica de geração dos Taludes na criação de Platôs
+	🔃 Ajustes do visual dos diálogos 
+
+	* 1.0.1
+	⚠️ Correção de sincronização de seleção
+	⚠️ Correção de exportação de polígono dxf
